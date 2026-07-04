@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Productivity Candle Timer",
+  "version": "1.0.0",
+  "description": "A beautiful, 3D animated melting candle timer to gamify your productive study hours.",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
